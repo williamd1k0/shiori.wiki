@@ -12,7 +12,7 @@
 
 4. Save all configs in a subfolder or a remote "public" folder (like a private gist).
 
-5. Execute the `main.py` script passing the specifc argumets.
+5. Execute the `main.py` script passing the specifc arguments.
  * `-d/-data <data-path>`: path for data/config files (required).
  * `-r/--remote`: Enable remote data load.
  * `-u/--url-prefix`: Prefix for all data download. If you use gist, the prefix will be `https://gist.github.com/user/gistcode/raw`.
